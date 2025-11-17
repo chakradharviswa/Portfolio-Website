@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CHAKRADHAR VISWA | Data Scientist Portfolio - Turning data into meaningful insights and business impact">
+  <meta name="keywords" content="Data Scientist, Machine Learning, Python, Portfolio, Data Analysis">
+  <meta name="author" content="CHAKRADHAR VISWA">
+  <meta property="og:title" content="CHAKRADHAR VISWA | Data Scientist">
+  <meta property="og:description" content="Turning data into meaningful insights and business impact">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="profile.jpg">
+  <title>CHAKRADHAR VISWA | Data Scientist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <canvas id="particles-canvas"></canvas>
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <a href="#hero">CHAKRADHAR VISWA</a>
+      </div>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <i class="fas fa-moon"></i>
+      </button>
+      <button class="mobile-menu-toggle" aria-label="Toggle menu" id="mobileMenuToggle">
+        <i class="fas fa-bars"></i>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+  <header class="hero" id="hero">
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-avatar">
+          <img src="profile.jpg" alt="CHAKRADHAR VISWA" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="avatar-placeholder" style="display:none;">
+            <i class="fas fa-user"></i>
+          </div>
+        </div>
+        <h1 class="hero-name">CHAKRADHAR VISWA</h1>
+        <p class="hero-role" id="typewriter"></p>
+        <p class="hero-tagline">Turning data into meaningful insights and business impact.</p>
+        <div class="hero-buttons">
+          <a href="resume.pdf" download class="btn btn-primary">
+            <i class="fas fa-download"></i> Download CV
+          </a>
+          <a href="#contact" class="btn btn-secondary">
+            <i class="fas fa-envelope"></i> Contact Me
+          </a>
+        </div>
+        <div class="hero-quick-info">
+          <span class="info-badge"><i class="fas fa-map-marker-alt"></i> Berhampur, India</span>
+          <span class="info-badge"><i class="fas fa-briefcase"></i> Fresher</span>
+          <span class="info-badge"><i class="fas fa-user-tie"></i> Open To: Data Scientist / Data Analyst / ML Engineer</span>
+        </div>
+        <div class="hero-social">
+          <a href="https://github.com/chakradharviswa" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="social-link">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/viswa-chakradhar-1b6124258?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="social-link">
+            <i class="fab fa-linkedin"></i>
+          </a>
+          <a href="mailto:chakradharviswa615@gmail.com" aria-label="Email" class="social-link">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="section about" id="about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+          <div class="about-text">
+            <p>
+              I am a passionate Data Scientist and Computer Science student in my final year at NIST, Berhampur. 
+              With a strong foundation in machine learning, data analysis, and software development, I specialize 
+              in building predictive models and data-driven applications that deliver real business value.
+            </p>
+            <p>
+              My expertise spans across Python programming, machine learning algorithms, data preprocessing, and 
+              statistical analysis. I have hands-on experience with popular ML libraries like Scikit-learn, Pandas, 
+              and NumPy, and I'm proficient in creating end-to-end data science solutions from data collection to 
+              model deployment.
+            </p>
+            <p>
+              I'm actively seeking opportunities as a <strong>Data Scientist</strong>, <strong>Data Analyst</strong>, 
+              or <strong>ML Engineer</strong> where I can leverage my technical skills to solve complex problems, 
+              extract actionable insights from data, and contribute to data-driven decision making.
+            </p>
+          </div>
+          <div class="about-stats">
+            <div class="stat-card">
+              <div class="stat-number" data-target="2">0</div>
+              <div class="stat-label">Major Projects</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number" data-target="3">0</div>
+              <div class="stat-label">Certifications</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section skills" id="skills">
+      <div class="container">
+        <h2 class="section-title">Skills & Tools</h2>
+        <div class="skills-grid">
+          <div class="skill-category">
+            <h3 class="category-title">Programming</h3>
+            <div class="skill-items">
+              <div class="skill-item" data-skill="Python" data-years="4" data-projects="8">
+                <i class="fab fa-python"></i>
+                <span>Python</span>
+                <div class="skill-progress">
+                  <div class="skill-progress-bar" style="width: 90%"></div>
+                </div>
+                <div class="skill-level">Advanced</div>
+                <div class="skill-tooltip">4 years experience • Used in 8+ projects</div>
+              </div>
+              <div class="skill-item" data-skill="JavaScript" data-years="2" data-projects="5">
+                <i class="fab fa-js"></i>
+                <span>JavaScript</span>
+                <div class="skill-progress">
+                  <div class="skill-progress-bar" style="width: 70%"></div>
+                </div>
+                <div class="skill-level">Intermediate</div>
+                <div class="skill-tooltip">2 years experience • Used in 5+ projects</div>
+              </div>
+              <div class="skill-item" data-skill="Java" data-years="2" data-projects="4">
+                <i class="fab fa-java"></i>
+                <span>Java</span>
+                <div class="skill-progress">
+                  <div class="skill-progress-bar" style="width: 65%"></div>
+                </div>
+                <div class="skill-level">Intermediate</div>
+                <div class="skill-tooltip">2 years experience • Used in 4+ projects</div>
+              </div>
+              <div class="skill-item" data-skill="SQL" data-years="3" data-projects="6">
+                <i class="fas fa-database"></i>
+                <span>SQL</span>
+                <div class="skill-progress">
+                  <div class="skill-progress-bar" style="width: 85%"></div>
+                </div>
+                <div class="skill-level">Advanced</div>
+                <div class="skill-tooltip">3 years experience • Used in 6+ projects</div>
+              </div>
+            </div>
+          </div>
+          <div class="skill-category">
+            <h3 class="category-title">Data & ML</h3>
+            <div class="skill-items">
+              <div class="skill-item" data-skill="Machine Learning" data-years="3" data-projects="7">
+                <i class="fas fa-brain"></i>
+                <span>Machine Learning</span>
+                <div class="skill-progress">
+                  <div class="skill-progress-bar" style="width: 88%"></div>
+                </div>
+                <div class="skill-level">Advanced</div>
+                <div class="skill-tooltip">3 years experience • Used in 7+ projects</div>
+              </div>
+              <div class="skill-item" data-skill="Pandas" data-years="3" data-projects="8">
+                <i class="fas fa-table"></i>
+                <span>Pandas</span>
+                <div class="skill-progress">
+                  <div class="skill-progress-bar" style="width: 90%"></div>
+                </div>
+                <div class="skill-level">Advanced</div>
+                <div class="skill-tooltip">3 years experience • Used in 8+ projects</div>
+              </div>
+              <div class="skill-item" data-skill="NumPy" data-years="3" data-projects="7">
+                <i class="fas fa-calculator"></i>
+                <span>NumPy</span>
+                <div class="skill-progress">
+                  <div class="skill-progress-bar" style="width: 87%"></div>
+                </div>
+                <div class="skill-level">Advanced</div>
+                <div class="skill-tooltip">3 years experience • Used in 7+ projects</div>
+              </div>
+              <div class="skill-item" data-skill="Scikit-learn" data-years="3" data-projects="6">
+                <i class="fas fa-robot"></i>
+                <span>Scikit-learn</span>
+                <div class="skill-progress">
+                  <div class="skill-progress-bar" style="width: 85%"></div>
+                </div>
+                <div class="skill-level">Advanced</div>
+                <div class="skill-tooltip">3 years experience • Used in 6+ projects</div>
+              </div>
+            </div>
+          </div>
+          <div class="skill-category">
+            <h3 class="category-title">Web Technologies</h3>
+            <div class="skill-items">
+              <div class="skill-item" data-skill="HTML5" data-years="3" data-projects="6">
+                <i class="fab fa-html5"></i>
+                <span>HTML5</span>
+                <div class="skill-progress">
+                  <div class="skill-progress-bar" style="width: 88%"></div>
+                </div>
+                <div class="skill-level">Advanced</div>
+                <div class="skill-tooltip">3 years experience • Used in 6+ projects</div>
+              </div>
+              <div class="skill-item" data-skill="CSS3" data-years="3" data-projects="6">
+                <i class="fab fa-css3-alt"></i>
+                <span>CSS3</span>
+                <div class="skill-progress">
+                  <div class="skill-progress-bar" style="width: 87%"></div>
+                </div>
+                <div class="skill-level">Advanced</div>
+                <div class="skill-tooltip">3 years experience • Used in 6+ projects</div>
+              </div>
+            </div>
+          </div>
+          <div class="skill-category">
+            <h3 class="category-title">Tools</h3>
+            <div class="skill-items">
+              <div class="skill-item" data-skill="Git" data-years="3" data-projects="10">
+                <i class="fab fa-git-alt"></i>
+                <span>Git</span>
+                <div class="skill-progress">
+                  <div class="skill-progress-bar" style="width: 75%"></div>
+                </div>
+                <div class="skill-level">Intermediate</div>
+                <div class="skill-tooltip">3 years experience • Used in 10+ projects</div>
+              </div>
+              <div class="skill-item" data-skill="Jupyter" data-years="3" data-projects="8">
+                <i class="fas fa-book"></i>
+                <span>Jupyter</span>
+                <div class="skill-progress">
+                  <div class="skill-progress-bar" style="width: 88%"></div>
+                </div>
+                <div class="skill-level">Advanced</div>
+                <div class="skill-tooltip">3 years experience • Used in 8+ projects</div>
+              </div>
+              <div class="skill-item" data-skill="VS Code" data-years="3" data-projects="10">
+                <i class="fas fa-code"></i>
+                <span>VS Code</span>
+                <div class="skill-progress">
+                  <div class="skill-progress-bar" style="width: 90%"></div>
+                </div>
+                <div class="skill-level">Advanced</div>
+                <div class="skill-tooltip">3 years experience • Used in 10+ projects</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="tech-highlights">
+          <h3 class="highlights-title">Tech Stack Highlights</h3>
+          <div class="tech-badges-row">
+            <span class="tech-highlight-badge"><i class="fab fa-python"></i> Python</span>
+            <span class="tech-highlight-badge"><i class="fas fa-brain"></i> Scikit-learn</span>
+            <span class="tech-highlight-badge"><i class="fas fa-table"></i> Pandas</span>
+            <span class="tech-highlight-badge"><i class="fas fa-calculator"></i> NumPy</span>
+            <span class="tech-highlight-badge"><i class="fas fa-database"></i> SQL</span>
+            <span class="tech-highlight-badge"><i class="fab fa-git-alt"></i> Git</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section projects" id="projects">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <div class="project-filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="machine-learning">Machine Learning</button>
+          <button class="filter-btn" data-filter="data-analysis">Data Analysis</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card" data-category="machine-learning" data-project="1">
+            <div class="project-header">
+              <h3 class="project-title">Disease Prediction using ML</h3>
+              <div class="project-links">
+                <a href="https://github.com/chakradharviswa/Disease-Prediction-Using-ML" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="#" aria-label="Live Demo">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+              </div>
+            </div>
+            <p class="project-problem">
+              Built a disease prediction system using patient data to enable early diagnosis and improve healthcare outcomes.
+            </p>
+            <ul class="project-details">
+              <li>Implemented Decision Tree, Random Forest, and Naive Bayes classifiers for accurate predictions</li>
+              <li>Performed comprehensive data preprocessing, feature engineering, and model evaluation</li>
+              <li>Achieved reliable prediction accuracy with optimized hyperparameters</li>
+            </ul>
+            <div class="project-tech">
+              <span class="tech-badge">Python</span>
+              <span class="tech-badge">Machine Learning</span>
+              <span class="tech-badge">Scikit-learn</span>
+              <span class="tech-badge">Pandas</span>
+            </div>
+            <button class="btn-view-details" data-project="1">View Details</button>
+          </article>
+          <article class="project-card" data-category="data-analysis" data-project="2">
+            <div class="project-header">
+              <h3 class="project-title">Electronics Sales Analysis</h3>
+              <div class="project-links">
+                <a href="https://github.com/chakradharviswa/Electronics-Sales-Analysis" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="#" aria-label="Live Demo">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+              </div>
+            </div>
+            <p class="project-problem">
+              Analyzed sales trends to identify best-selling products and peak sales periods for strategic business decisions.
+            </p>
+            <ul class="project-details">
+              <li>Cleaned and organized sales data from multiple sources for comprehensive analysis</li>
+              <li>Created visual reports illustrating regional sales performance and customer buying behavior</li>
+              <li>Identified key trends and patterns to optimize inventory and marketing strategies</li>
+            </ul>
+            <div class="project-tech">
+              <span class="tech-badge">Python</span>
+              <span class="tech-badge">Data Analysis</span>
+              <span class="tech-badge">Pandas</span>
+              <span class="tech-badge">Matplotlib</span>
+            </div>
+            <button class="btn-view-details" data-project="2">View Details</button>
+          </article>
+          <article class="project-card" data-category="web" data-project="3">
+            <div class="project-header">
+              <h3 class="project-title">Portfolio Website</h3>
+              <div class="project-links">
+                <a href="https://github.com/chakradharviswa" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="#" aria-label="Live Demo">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+              </div>
+            </div>
+            <p class="project-problem">
+              A responsive and modern portfolio website showcasing skills, projects, and professional experience.
+            </p>
+            <ul class="project-details">
+              <li>Built with HTML5, CSS3, and vanilla JavaScript with smooth animations</li>
+              <li>Fully responsive design optimized for mobile, tablet, and desktop devices</li>
+              <li>Implemented interactive features including project filters and scroll animations</li>
+            </ul>
+            <div class="project-tech">
+              <span class="tech-badge">HTML5</span>
+              <span class="tech-badge">CSS3</span>
+              <span class="tech-badge">JavaScript</span>
+            </div>
+            <button class="btn-view-details" data-project="3">View Details</button>
+          </article>
+          <article class="project-card" data-category="machine-learning" data-project="4">
+            <div class="project-header">
+              <h3 class="project-title">Image Processing</h3>
+              <div class="project-links">
+                <a href="https://github.com/chakradharviswa" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="#" aria-label="Live Demo">
+                  <i class="fas fa-external-link-alt"></i>
+                </a>
+              </div>
+            </div>
+            <p class="project-problem">
+              Developed image processing algorithms for various transformations and enhancements using computer vision techniques.
+            </p>
+            <ul class="project-details">
+              <li>Implemented filters, edge detection, and image manipulation techniques</li>
+              <li>Created automated image enhancement pipeline for batch processing</li>
+              <li>Applied advanced algorithms for noise reduction and feature extraction</li>
+            </ul>
+            <div class="project-tech">
+              <span class="tech-badge">Python</span>
+              <span class="tech-badge">OpenCV</span>
+              <span class="tech-badge">NumPy</span>
+            </div>
+            <button class="btn-view-details" data-project="4">View Details</button>
+          </article>
+        </div>
+      </div>
+    </section>
+    <div class="project-modal" id="projectModal">
+      <div class="modal-content">
+        <button class="modal-close" id="modalClose" aria-label="Close modal">
+          <i class="fas fa-times"></i>
+        </button>
+        <h2 class="modal-title" id="modalTitle"></h2>
+        <p class="modal-problem" id="modalProblem"></p>
+        <div class="modal-details" id="modalDetails"></div>
+        <div class="modal-tech" id="modalTech"></div>
+        <div class="modal-role" id="modalRole"></div>
+        <div class="modal-actions">
+          <a href="#" id="modalGitHub" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <i class="fab fa-github"></i> View on GitHub
+          </a>
+          <a href="#" id="modalDemo" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <i class="fas fa-external-link-alt"></i> Live Demo
+          </a>
+        </div>
+      </div>
+    </div>
+    <section class="section education" id="education">
+      <div class="container">
+        <h2 class="section-title">Education</h2>
+        <div class="education-timeline">
+          <div class="education-item">
+            <div class="education-icon">
+              <i class="fas fa-graduation-cap"></i>
+            </div>
+            <div class="education-year">2022 - 2026</div>
+            <div class="education-content">
+              <h3 class="education-degree">B.Tech in Computer Science and Technology</h3>
+              <p class="education-institution">National Institute of Science and Technology (NIST), Berhampur</p>
+              <p class="education-details">
+                <strong>Expected Graduation:</strong> 2026<br>
+                <strong>Key Highlights:</strong> Comprehensive curriculum covering algorithms, data structures, machine learning, 
+                software engineering, and database management systems. Active participation in data science projects and competitions.
+              </p>
+            </div>
+          </div>
+          <div class="education-item">
+            <div class="education-icon">
+              <i class="fas fa-school"></i>
+            </div>
+            <div class="education-year">2020 - 2022</div>
+            <div class="education-content">
+              <h3 class="education-degree">Higher Secondary Education (12th Grade)</h3>
+              <p class="education-institution">Takshashila Residential School, Ankushpur, Berhampur</p>
+              <p class="education-details">
+                <strong>Completed:</strong> 2022<br>
+                <strong>Focus:</strong> Science and Mathematics, laying the foundation for technical studies.
+              </p>
+            </div>
+          </div>
+          <div class="education-item">
+            <div class="education-icon">
+              <i class="fas fa-book"></i>
+            </div>
+            <div class="education-year">2018 - 2020</div>
+            <div class="education-content">
+              <h3 class="education-degree">Secondary Education (10th Grade)</h3>
+              <p class="education-institution">DAV Public School, Berhampur</p>
+              <p class="education-details">
+                <strong>Completed:</strong> 2020<br>
+                <strong>Achievement:</strong> Strong academic performance with excellence in Mathematics and Science subjects.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section experience" id="experience">
+      <div class="container">
+        <h2 class="section-title">Experience</h2>
+        <div class="experience-timeline">
+          <article class="experience-item">
+            <div class="experience-icon">
+              <i class="fas fa-laptop-code"></i>
+            </div>
+            <div class="experience-content-wrapper">
+              <div class="experience-header">
+                <h3 class="experience-role">Data Science Projects & Research</h3>
+                <span class="experience-period">2025 - Present</span>
+              </div>
+              <p class="experience-company">Academic & Personal Projects</p>
+              <ul class="experience-details">
+                <li>Developed and deployed machine learning models for disease prediction with high accuracy rates</li>
+                <li>Conducted comprehensive data analysis on sales datasets, identifying key trends and business insights</li>
+                <li>Built end-to-end data science pipelines from data collection to model evaluation and visualization</li>
+                <li>Collaborated on research projects involving advanced ML algorithms and statistical analysis</li>
+              </ul>
+            </div>
+          </article>
+          <article class="experience-item">
+            <div class="experience-icon">
+              <i class="fas fa-code"></i>
+            </div>
+            <div class="experience-content-wrapper">
+              <div class="experience-header">
+                <h3 class="experience-role">Software Development Projects</h3>
+                <span class="experience-period">2024 </span>
+              </div>
+              <p class="experience-company">Freelance & Academic</p>
+              <ul class="experience-details">
+                <li>Created responsive web applications using modern front-end technologies</li>
+                <li>Implemented image processing solutions using Python and OpenCV for various applications</li>
+                <li>Developed portfolio websites and interactive dashboards for data visualization</li>
+                <li>Maintained version control using Git and collaborated on open-source projects</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section achievements" id="achievements">
+      <div class="container">
+        <h2 class="section-title">Achievements & Certifications</h2>
+        <div class="achievements-grid">
+          <div class="achievement-item">
+            <div class="achievement-icon">
+              <i class="fas fa-certificate"></i>
+            </div>
+            <h3 class="achievement-title">Machine Learning Certifications</h3>
+            <p class="achievement-desc">Completed multiple ML courses covering supervised and unsupervised learning</p>
+          </div>
+          <div class="achievement-item">
+            <div class="achievement-icon">
+              <i class="fas fa-trophy"></i>
+            </div>
+            <h3 class="achievement-title">Real-World Applications
+            </h3>
+            <p class="achievement-desc">Active participant in data science and ML project works</p>
+          </div>
+          <div class="achievement-item">
+            <div class="achievement-icon">
+              <i class="fas fa-code"></i>
+            </div>
+            <h3 class="achievement-title">Open Source Contributions</h3>
+            <p class="achievement-desc">Contributed to GitHub repositories and data science projects</p>
+          </div>
+          <div class="achievement-item">
+            <div class="achievement-icon">
+              <i class="fas fa-graduation-cap"></i>
+            </div>
+            <h3 class="achievement-title">Academic Excellence</h3>
+            <p class="achievement-desc">Consistent academic performance in Computer Science and Technology</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section why-hire" id="why-hire">
+      <div class="container">
+        <h2 class="section-title">What I Can Do For You</h2>
+        <div class="hire-grid">
+          <div class="hire-card">
+            <div class="hire-icon">
+              <i class="fas fa-chart-line"></i>
+            </div>
+            <h3 class="hire-title">Building Predictive Models</h3>
+            <p class="hire-desc">Develop and deploy machine learning models that predict outcomes, identify patterns, and drive data-driven decisions for your business.</p>
+          </div>
+          <div class="hire-card">
+            <div class="hire-icon">
+              <i class="fas fa-database"></i>
+            </div>
+            <h3 class="hire-title">Cleaning & Visualizing Data</h3>
+            <p class="hire-desc">Transform raw, messy data into clean, structured datasets and create compelling visualizations that tell a clear story.</p>
+          </div>
+          <div class="hire-card">
+            <div class="hire-icon">
+              <i class="fas fa-tachometer-alt"></i>
+            </div>
+            <h3 class="hire-title">Automating Reports & Dashboards</h3>
+            <p class="hire-desc">Build automated reporting systems and interactive dashboards that provide real-time insights and save valuable time.</p>
+          </div>
+          <div class="hire-card">
+            <div class="hire-icon">
+              <i class="fas fa-comments"></i>
+            </div>
+            <h3 class="hire-title">Communicating Data Insights</h3>
+            <p class="hire-desc">Translate complex data findings into clear, actionable insights that stakeholders can understand and act upon.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section testimonials" id="testimonials">
+      <div class="container">
+        <h2 class="section-title">Testimonials</h2>
+        <div class="testimonials-carousel">
+          <button class="carousel-btn carousel-prev" id="carouselPrev" aria-label="Previous">
+            <i class="fas fa-chevron-left"></i>
+          </button>
+          <div class="testimonials-track" id="testimonialsTrack">
+            <div class="testimonial-card active">
+              <div class="testimonial-quote">
+                <i class="fas fa-quote-left"></i>
+              </div>
+              <p class="testimonial-text">
+                "Chakradhar demonstrates exceptional analytical skills and a strong grasp of machine learning concepts. 
+                His disease prediction project showcased his ability to work with complex datasets and deliver practical solutions."
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar">
+                  <i class="fas fa-user-tie"></i>
+                </div>
+                <div class="author-info">
+                  <h4 class="author-name">Professor / Mentor</h4>
+                  <p class="author-role">NIST, Berhampur</p>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="testimonial-quote">
+                <i class="fas fa-quote-left"></i>
+              </div>
+              <p class="testimonial-text">
+                "Working with Chakradhar on the sales analysis project was a great experience. He has a keen eye for detail 
+                and consistently delivers high-quality work. His data visualization skills are impressive."
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar">
+                  <i class="fas fa-user-tie"></i>
+                </div>
+                <div class="author-info">
+                  <h4 class="author-name">Team Lead</h4>
+                  <p class="author-role">Project Collaboration</p>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="testimonial-quote">
+                <i class="fas fa-quote-left"></i>
+              </div>
+              <p class="testimonial-text">
+                "Working with Chakradhar always been a great experience. He quickly understands new concepts, contributes variable ideas and 
+                consistently delivers quality work. His technical curosity sets him apart"
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar">
+                  <i class="fas fa-user-tie"></i>
+                </div>
+                <div class="author-info">
+                  <h4 class="author-name">Product Engineer</h4>
+                  <p class="author-role">Olam , Chennai</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button class="carousel-btn carousel-next" id="carouselNext" aria-label="Next">
+            <i class="fas fa-chevron-right"></i>
+          </button>
+        </div>
+        <div class="carousel-dots">
+          <span class="dot active" data-slide="0"></span>
+          <span class="dot" data-slide="1"></span>
+          <span class="dot" data-slide="2"></span>
+        </div>
+      </div>
+    </section>
+    <section class="section contact" id="contact">
+      <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="contact-intro">Have an idea or opportunity you'd like to discuss? I'm always open to connecting and exploring new possibilities!</p>
+        <div class="contact-content">
+          <div class="contact-info">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="contact-details">
+                <h3>Email</h3>
+                <a href="mailto:chakradharviswa615@gmail.com">chakradharviswa615@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fab fa-linkedin"></i>
+              </div>
+              <div class="contact-details">
+                <h3>LinkedIn</h3>
+                <a href="https://www.linkedin.com/in/viswa-chakradhar-1b6124258?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener noreferrer">Connect with me</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fab fa-github"></i>
+              </div>
+              <div class="contact-details">
+                <h3>GitHub</h3>
+                <a href="https://github.com/chakradharviswa" target="_blank" rel="noopener noreferrer">View my work</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-phone"></i>
+              </div>
+              <div class="contact-details">
+                <h3>Phone</h3>
+                <a href="tel:+917077779944">+91 7077779944</a>
+              </div>
+            </div>
+          </div>
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" required aria-required="true" aria-label="Your name">
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required aria-required="true" aria-label="Your email">
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required aria-required="true" aria-label="Your message"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" id="submitBtn">
+              <span class="btn-text"><i class="fas fa-paper-plane"></i> Send Message</span>
+              <span class="btn-spinner" style="display: none;"><i class="fas fa-spinner fa-spin"></i> Sending...</span>
+            </button>
+            <div class="form-message" id="formMessage"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 CHAKRADHAR VISWA. All Rights Reserved.</p>
+      <p class="footer-built">Built with <i class="fas fa-heart"></i></p>
+    </div>
+  </footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
