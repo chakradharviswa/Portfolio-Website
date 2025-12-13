@@ -560,6 +560,13 @@ const contactForm = document.getElementById('contactForm');
 const formMessage = document.getElementById('formMessage');
 const submitBtn = document.getElementById('submitBtn');
 
+// Web3Forms Configuration
+// IMPORTANT: Get your access key from https://web3forms.com/
+// 1. Go to https://web3forms.com/
+// 2. Enter your email: chakradharviswa615@gmail.com
+// 3. Copy the access key and replace 'YOUR_ACCESS_KEY' below
+const WEB3FORMS_ACCESS_KEY = 'b5c84891-1982-4150-ac42-095320edc08d'; // Replace with your Web3Forms access key
+
 function showFormMessage(message, type) {
   if (formMessage) {
     formMessage.textContent = message;
@@ -572,7 +579,7 @@ if (contactForm && submitBtn) {
   const btnText = submitBtn.querySelector('.btn-text');
   const btnSpinner = submitBtn.querySelector('.btn-spinner');
   
-  contactForm.addEventListener('submit', (e) => {
+  contactForm.addEventListener('submit', async (e) => {
     e.preventDefault();
     
     const name = document.getElementById('name');
@@ -598,17 +605,60 @@ if (contactForm && submitBtn) {
     if (btnSpinner) btnSpinner.style.display = 'inline-flex';
     submitBtn.disabled = true;
     
-    setTimeout(() => {
-      showFormMessage('Thank you for your message! I\'ll get back to you soon.', 'success');
-      contactForm.reset();
+    try {
+      // Check if Web3Forms is configured
+      if (WEB3FORMS_ACCESS_KEY === 'YOUR_ACCESS_KEY') {
+        throw new Error('Web3Forms is not configured. Please get your access key from https://web3forms.com/ and update WEB3FORMS_ACCESS_KEY in script.js');
+      }
+      
+      // Get honeypot value (should be empty/false for real users)
+      const botcheck = contactForm.querySelector('input[name="botcheck"]');
+      const botcheckValue = botcheck ? botcheck.checked : false;
+      
+      // Send email using Web3Forms
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Accept': 'application/json'
+        },
+        body: JSON.stringify({
+          access_key: WEB3FORMS_ACCESS_KEY,
+          subject: `New Contact Form Message from ${nameValue}`,
+          from_name: nameValue,
+          email: emailValue,
+          message: messageValue,
+          botcheck: botcheckValue
+        })
+      });
+      
+      const result = await response.json();
+      
+      if (result.success) {
+        // Success
+        showFormMessage('Thank you for your message! I\'ll get back to you soon.', 'success');
+        contactForm.reset();
+      } else {
+        throw new Error(result.message || 'Failed to send message');
+      }
+      
+    } catch (error) {
+      console.error('Email sending error:', error);
+      showFormMessage(
+        error.message || 'Failed to send message. Please try again later or contact me directly at chakradharviswa615@gmail.com',
+        'error'
+      );
+    } finally {
+      // Reset button state
       if (btnText) btnText.style.display = 'inline-flex';
       if (btnSpinner) btnSpinner.style.display = 'none';
+      submitBtn.disabled = false;
       
+      // Hide message after 5 seconds
       setTimeout(() => {
-        submitBtn.disabled = false;
         if (formMessage) formMessage.style.display = 'none';
-      }, 3000);
-    }, 1500);
+      }, 5000);
+    }
   });
 }
 
